@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panduan Latihan — SahabatStroke</title>
+    <meta name="description" content="Panduan latihan rehabilitasi stroke untuk latihan mandiri dan dengan bantuan keluarga.">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#2563eb">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🫂</text></svg>">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Lewati ke konten utama</a>
+    
+    <header class="header">
+        <div class="container">
+            <div class="brand">
+                <h1 class="brand-title">🫂 SahabatStroke</h1>
+                <a href="index.html" class="back-btn">← Kembali ke Beranda</a>
+            </div>
+            <div class="accessibility-controls">
+                <button id="toggle-large-text" class="toggle-btn" aria-pressed="false">
+                    <span class="toggle-icon">🔍</span>
+                    Mode Teks Besar
+                </button>
+                <button id="toggle-high-contrast" class="toggle-btn" aria-pressed="false">
+                    <span class="toggle-icon">🌓</span>
+                    Mode Kontras Tinggi
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content" class="main">
+        <section class="page-header">
+            <div class="container">
+                <h2 class="page-title">🏃 Panduan Latihan</h2>
+                <p class="page-subtitle">Latihan rehabilitasi untuk meningkatkan kemandirian dan kualitas hidup</p>
+                
+                <button id="download-schedule" class="btn btn-secondary">
+                    📄 Unduh Jadwal Latihan (PDF)
+                </button>
+            </div>
+        </section>
+
+        <section class="exercise-sections">
+            <div class="container">
+                <div class="section-tabs">
+                    <button class="tab-btn active" data-tab="independent">Latihan Mandiri</button>
+                    <button class="tab-btn" data-tab="assisted">Latihan dengan Bantuan</button>
+                </div>
+
+                <!-- Latihan Mandiri -->
+                <div id="independent" class="tab-content active">
+                    <h3 class="section-title">Latihan Mandiri</h3>
+                    
+                    <div class="exercise-category">
+                        <h4 class="category-title">💪 Latihan Motorik Tangan</h4>
+                        <div class="exercise-card">
+                            <div class="exercise-media">
+                                <img src="https://images.pexels.com/photos/6975474/pexels-photo-6975474.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Latihan genggam tangan" loading="lazy">
+                            </div>
+                            <div class="exercise-content">
+                                <h5>Latihan Genggam dan Buka Tangan</h5>
+                                <ol class="exercise-steps">
+                                    <li>Duduk dengan nyaman, punggung tegak</li>
+                                    <li>Kepalkan tangan dengan kuat selama 5 detik</li>
+                                    <li>Buka tangan perlahan, rentangkan jari-jari</li>
+                                    <li>Tahan posisi terbuka selama 5 detik</li>
+                                    <li>Ulangi 10-15 kali untuk setiap tangan</li>
+                                </ol>
+                                <div class="exercise-tips">
+                                    <strong>Tips:</strong> Lakukan 3 kali sehari. Jika tangan terasa kaku, kompres hangat sebelum latihan.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="exercise-card">
+                            <div class="exercise-media">
+                                <img src="https://images.pexels.com/photos/6303707/pexels-photo-6303707.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Latihan jari" loading="lazy">
+                            </div>
+                            <div class="exercise-content">
+                                <h5>Latihan Koordinasi Jari</h5>
+                                <ol class="exercise-steps">
+                                    <li>Sentuh ibu jari dengan jari telunjuk</li>
+                                    <li>Lanjut dengan jari tengah, jari manis, kelingking</li>
+                                    <li>Kembali ke jari manis, tengah, telunjuk</li>
+                                    <li>Lakukan perlahan dengan gerakan terkontrol</li>
+                                    <li>Ulangi 10 siklus untuk setiap tangan</li>
+                                </ol>
+                                <div class="exercise-tips">
+                                    <strong>Tips:</strong> Mulai dengan tempo lambat, tingkatkan kecepatan secara bertahap.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="exercise-category">
+                        <h4 class="category-title">🦶 Latihan Motorik Kaki</h4>
+                        <div class="exercise-card">
+                            <div class="exercise-media">
+                                <img src="https://images.pexels.com/photos/7188792/pexels-photo-7188792.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Latihan kaki" loading="lazy">
+                            </div>
+                            <div class="exercise-content">
+                                <h5>Latihan Angkat Kaki</h5>
+                                <ol class="exercise-steps">
+                                    <li>Duduk di kursi dengan punggung tegak</li>
+                                    <li>Angkat satu kaki perlahan hingga lurus</li>
+                                    <li>Tahan posisi selama 5 detik</li>
+                                    <li>Turunkan kaki perlahan</li>
+                                    <li>Ulangi 10 kali untuk setiap kaki</li>
+                                </ol>
+                                <div class="exercise-tips">
+                                    <strong>Tips:</strong> Jika sulit, mulai dengan mengangkat kaki setengah saja.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="exercise-category">
+                        <h4 class="category-title">🗣️ Latihan Bicara</h4>
+                        <div class="exercise-card">
+                            <div class="exercise-content">
+                                <h5>Latihan Artikulasi Dasar</h5>
+                                <ol class="exercise-steps">
+                                    <li>Duduk di depan cermin</li>
+                                    <li>Ucapkan huruf vokal: A-E-I-O-U</li>
+                                    <li>Tahan setiap suara selama 3 detik</li>
+                                    <li>Lanjut dengan konsonan: BA-DA-GA-KA-PA</li>
+                                    <li>Ulangi 5 kali setiap sesi</li>
+                                </ol>
+                                <div class="exercise-tips">
+                                    <strong>Tips:</strong> Berlatih 15 menit setiap hari. Minum air putih untuk menjaga kelembaban mulut.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Latihan dengan Bantuan -->
+                <div id="assisted" class="tab-content">
+                    <h3 class="section-title">Latihan dengan Bantuan Keluarga</h3>
+                    
+                    <div class="exercise-category">
+                        <h4 class="category-title">🤝 Latihan Keseimbangan</h4>
+                        <div class="exercise-card">
+                            <div class="exercise-media">
+                                <img src="https://images.pexels.com/photos/6975512/pexels-photo-6975512.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Latihan keseimbangan dengan bantuan" loading="lazy">
+                            </div>
+                            <div class="exercise-content">
+                                <h5>Latihan Berdiri dengan Dukungan</h5>
+                                <ol class="exercise-steps">
+                                    <li>Keluarga berdiri di samping pasien</li>
+                                    <li>Pasien berdiri perlahan dengan bantuan</li>
+                                    <li>Tahan posisi berdiri selama 30 detik</li>
+                                    <li>Duduk kembali dengan bantuan</li>
+                                    <li>Ulangi 5-10 kali sesuai kemampuan</li>
+                                </ol>
+                                <div class="exercise-tips">
+                                    <strong>Untuk Keluarga:</strong> Selalu siap menopang. Jangan memaksa jika pasien merasa pusing.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="exercise-category">
+                        <h4 class="category-title">🚶 Latihan Berjalan</h4>
+                        <div class="exercise-card">
+                            <div class="exercise-media">
+                                <img src="https://images.pexels.com/photos/7646990/pexels-photo-7646990.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Latihan berjalan dengan bantuan" loading="lazy">
+                            </div>
+                            <div class="exercise-content">
+                                <h5>Latihan Jalan di Tempat</h5>
+                                <ol class="exercise-steps">
+                                    <li>Keluarga berdiri di depan untuk memberi dukungan</li>
+                                    <li>Pasien mengangkat kaki kanan di tempat</li>
+                                    <li>Turunkan, lalu angkat kaki kiri</li>
+                                    <li>Lakukan gerakan seperti jalan di tempat</li>
+                                    <li>Mulai 1 menit, tambah bertahap</li>
+                                </ol>
+                                <div class="exercise-tips">
+                                    <strong>Untuk Keluarga:</strong> Berikan motivasi dan hitung bersama untuk menjaga semangat.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="emergency-info">
+                <h3>Darurat Medis</h3>
+                <a href="tel:119" class="emergency-btn">📞 Telepon 119</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

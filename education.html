@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edukasi — SahabatStroke</title>
+    <meta name="description" content="Artikel edukasi kesehatan tentang stroke, perawatan, nutrisi, dan tips kemandirian.">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#2563eb">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🫂</text></svg>">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Lewati ke konten utama</a>
+    
+    <header class="header">
+        <div class="container">
+            <div class="brand">
+                <h1 class="brand-title">🫂 SahabatStroke</h1>
+                <a href="index.html" class="back-btn">← Kembali ke Beranda</a>
+            </div>
+            <div class="accessibility-controls">
+                <button id="toggle-large-text" class="toggle-btn" aria-pressed="false">
+                    <span class="toggle-icon">🔍</span>
+                    Mode Teks Besar
+                </button>
+                <button id="toggle-high-contrast" class="toggle-btn" aria-pressed="false">
+                    <span class="toggle-icon">🌓</span>
+                    Mode Kontras Tinggi
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content" class="main">
+        <section class="page-header">
+            <div class="container">
+                <h2 class="page-title">📘 Edukasi</h2>
+                <p class="page-subtitle">Artikel dan panduan untuk memahami stroke dan perawatannya</p>
+            </div>
+        </section>
+
+        <section class="education-content">
+            <div class="container">
+                <div class="education-grid">
+                    <article class="education-card" data-article="stroke-basics">
+                        <div class="card-icon">🧠</div>
+                        <h3 class="card-title">Apa itu Stroke?</h3>
+                        <p class="card-summary">Memahami penyebab, jenis, dan dampak stroke pada tubuh.</p>
+                        <button class="card-btn" onclick="showArticle('stroke-basics')">Baca Artikel</button>
+                        <button class="tts-btn" onclick="readArticle('stroke-basics')">🔊 Bacakan Teks</button>
+                    </article>
+
+                    <article class="education-card" data-article="post-stroke-care">
+                        <div class="card-icon">🏥</div>
+                        <h3 class="card-title">Perawatan Pasca-Stroke</h3>
+                        <p class="card-summary">Panduan perawatan setelah kejadian stroke untuk pemulihan optimal.</p>
+                        <button class="card-btn" onclick="showArticle('post-stroke-care')">Baca Artikel</button>
+                        <button class="tts-btn" onclick="readArticle('post-stroke-care')">🔊 Bacakan Teks</button>
+                    </article>
+
+                    <article class="education-card" data-article="nutrition">
+                        <div class="card-icon">🥗</div>
+                        <h3 class="card-title">Nutrisi & Gizi</h3>
+                        <p class="card-summary">Menu sehat dan tips nutrisi untuk mendukung pemulihan stroke.</p>
+                        <button class="card-btn" onclick="showArticle('nutrition')">Baca Artikel</button>
+                        <button class="tts-btn" onclick="readArticle('nutrition')">🔊 Bacakan Teks</button>
+                    </article>
+
+                    <article class="education-card" data-article="daily-activities">
+                        <div class="card-icon">🏠</div>
+                        <h3 class="card-title">Aktivitas Harian</h3>
+                        <p class="card-summary">Tips menjalani aktivitas sehari-hari dengan mandiri dan aman.</p>
+                        <button class="card-btn" onclick="showArticle('daily-activities')">Baca Artikel</button>
+                        <button class="tts-btn" onclick="readArticle('daily-activities')">🔊 Bacakan Teks</button>
+                    </article>
+
+                    <article class="education-card" data-article="mental-health">
+                        <div class="card-icon">💚</div>
+                        <h3 class="card-title">Kesehatan Mental</h3>
+                        <p class="card-summary">Menjaga kesehatan emosi dan mental selama proses pemulihan.</p>
+                        <button class="card-btn" onclick="showArticle('mental-health')">Baca Artikel</button>
+                        <button class="tts-btn" onclick="readArticle('mental-health')">🔊 Bacakan Teks</button>
+                    </article>
+
+                    <article class="education-card" data-article="complications">
+                        <div class="card-icon">⚠️</div>
+                        <h3 class="card-title">Pencegahan Komplikasi</h3>
+                        <p class="card-summary">Cara mencegah komplikasi dan menjaga kesehatan jangka panjang.</p>
+                        <button class="card-btn" onclick="showArticle('complications')">Baca Artikel</button>
+                        <button class="tts-btn" onclick="readArticle('complications')">🔊 Bacakan Teks</button>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Article Modal -->
+        <div id="article-modal" class="modal" style="display: none;">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3 id="modal-title"></h3>
+                    <button class="modal-close" onclick="closeModal()">&times;</button>
+                </div>
+                <div class="modal-body">
+                    <div class="article-controls">
+                        <button id="modal-tts" class="btn btn-secondary">🔊 Bacakan Artikel</button>
+                        <button id="stop-tts" class="btn btn-outline" style="display: none;">⏹️ Berhenti</button>
+                    </div>
+                    <div id="modal-content-text" class="article-text"></div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="emergency-info">
+                <h3>Darurat Medis</h3>
+                <a href="tel:119" class="emergency-btn">📞 Telepon 119</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

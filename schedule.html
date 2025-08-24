@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jadwal Terapi — SahabatStroke</title>
+    <meta name="description" content="Checklist harian untuk jadwal terapi dan aktivitas rehabilitasi stroke.">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#2563eb">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🫂</text></svg>">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Lewati ke konten utama</a>
+    
+    <header class="header">
+        <div class="container">
+            <div class="brand">
+                <h1 class="brand-title">🫂 SahabatStroke</h1>
+                <a href="index.html" class="back-btn">← Kembali ke Beranda</a>
+            </div>
+            <div class="accessibility-controls">
+                <button id="toggle-large-text" class="toggle-btn" aria-pressed="false">
+                    <span class="toggle-icon">🔍</span>
+                    Mode Teks Besar
+                </button>
+                <button id="toggle-high-contrast" class="toggle-btn" aria-pressed="false">
+                    <span class="toggle-icon">🌓</span>
+                    Mode Kontras Tinggi
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content" class="main">
+        <section class="page-header">
+            <div class="container">
+                <h2 class="page-title">📅 Jadwal Terapi</h2>
+                <p class="page-subtitle">Checklist harian aktivitas terapi dan rehabilitasi</p>
+                <div class="schedule-date">
+                    <strong>Hari ini: <span id="current-date"></span></strong>
+                </div>
+            </div>
+        </section>
+
+        <section class="schedule-content">
+            <div class="container">
+                <div class="schedule-controls">
+                    <button id="reset-schedule" class="btn btn-outline">🔄 Reset Checklist</button>
+                    <button id="customize-schedule" class="btn btn-secondary">⚙️ Sesuaikan Jadwal</button>
+                </div>
+
+                <div class="schedule-sections">
+                    <div class="time-section">
+                        <h3 class="time-title">🌅 Pagi (06:00 - 10:00)</h3>
+                        <div id="morning-tasks" class="task-list">
+                            <!-- Tasks will be loaded by JavaScript -->
+                        </div>
+                    </div>
+
+                    <div class="time-section">
+                        <h3 class="time-title">☀️ Siang (10:00 - 15:00)</h3>
+                        <div id="afternoon-tasks" class="task-list">
+                            <!-- Tasks will be loaded by JavaScript -->
+                        </div>
+                    </div>
+
+                    <div class="time-section">
+                        <h3 class="time-title">🌇 Sore (15:00 - 19:00)</h3>
+                        <div id="evening-tasks" class="task-list">
+                            <!-- Tasks will be loaded by JavaScript -->
+                        </div>
+                    </div>
+                </div>
+
+                <div class="progress-summary">
+                    <h3>Progress Hari Ini</h3>
+                    <div class="progress-bar">
+                        <div id="progress-fill" class="progress-fill"></div>
+                    </div>
+                    <p id="progress-text" class="progress-text"></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Customize Schedule Modal -->
+        <div id="customize-modal" class="modal" style="display: none;">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3>Sesuaikan Jadwal Terapi</h3>
+                    <button class="modal-close" onclick="closeCustomizeModal()">&times;</button>
+                </div>
+                <div class="modal-body">
+                    <div class="customize-section">
+                        <h4>Pilih Aktivitas yang Sesuai</h4>
+                        <div id="available-tasks" class="task-options">
+                            <!-- Available tasks will be populated by JavaScript -->
+                        </div>
+                        <button id="save-customization" class="btn btn-primary">💾 Simpan Perubahan</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="emergency-info">
+                <h3>Darurat Medis</h3>
+                <a href="tel:119" class="emergency-btn">📞 Telepon 119</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

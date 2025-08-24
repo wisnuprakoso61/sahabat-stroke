@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monitoring Aktivitas — SahabatStroke</title>
+    <meta name="description" content="Catat dan monitor perkembangan kemandirian aktivitas harian pasien stroke.">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#2563eb">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🫂</text></svg>">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Lewati ke konten utama</a>
+    
+    <header class="header">
+        <div class="container">
+            <div class="brand">
+                <h1 class="brand-title">🫂 SahabatStroke</h1>
+                <a href="index.html" class="back-btn">← Kembali ke Beranda</a>
+            </div>
+            <div class="accessibility-controls">
+                <button id="toggle-large-text" class="toggle-btn" aria-pressed="false">
+                    <span class="toggle-icon">🔍</span>
+                    Mode Teks Besar
+                </button>
+                <button id="toggle-high-contrast" class="toggle-btn" aria-pressed="false">
+                    <span class="toggle-icon">🌓</span>
+                    Mode Kontras Tinggi
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content" class="main">
+        <section class="page-header">
+            <div class="container">
+                <h2 class="page-title">📊 Monitoring Aktivitas</h2>
+                <p class="page-subtitle">Catat perkembangan kemandirian harian Anda</p>
+                <div class="monitoring-date">
+                    <strong>Tanggal: <span id="monitoring-date"></span></strong>
+                </div>
+            </div>
+        </section>
+
+        <section class="monitoring-form">
+            <div class="container">
+                <div class="form-card">
+                    <h3>Catat Aktivitas Hari Ini</h3>
+                    <form id="activity-form" class="activity-form">
+                        <div class="activity-grid">
+                            <div class="activity-item">
+                                <div class="activity-icon">🚶</div>
+                                <label class="activity-label">
+                                    <strong>Jalan Kaki</strong>
+                                    <small>Berjalan dalam rumah atau keluar rumah</small>
+                                </label>
+                                <div class="status-options">
+                                    <label class="status-radio">
+                                        <input type="radio" name="walking" value="mandiri">
+                                        <span class="radio-custom"></span>
+                                        Mandiri
+                                    </label>
+                                    <label class="status-radio">
+                                        <input type="radio" name="walking" value="dibantu">
+                                        <span class="radio-custom"></span>
+                                        Dibantu
+                                    </label>
+                                    <label class="status-radio">
+                                        <input type="radio" name="walking" value="tidak">
+                                        <span class="radio-custom"></span>
+                                        Tidak Dilakukan
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div class="activity-item">
+                                <div class="activity-icon">🖐️</div>
+                                <label class="activity-label">
+                                    <strong>Latihan Tangan</strong>
+                                    <small>Gerakan motorik halus dan kasar</small>
+                                </label>
+                                <div class="status-options">
+                                    <label class="status-radio">
+                                        <input type="radio" name="hands" value="mandiri">
+                                        <span class="radio-custom"></span>
+                                        Mandiri
+                                    </label>
+                                    <label class="status-radio">
+                                        <input type="radio" name="hands" value="dibantu">
+                                        <span class="radio-custom"></span>
+                                        Dibantu
+                                    </label>
+                                    <label class="status-radio">
+                                        <input type="radio" name="hands" value="tidak">
+                                        <span class="radio-custom"></span>
+                                        Tidak Dilakukan
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div class="activity-item">
+                                <div class="activity-icon">🍽️</div>
+                                <label class="activity-label">
+                                    <strong>Makan</strong>
+                                    <small>Makan dan minum sendiri</small>
+                                </label>
+                                <div class="status-options">
+                                    <label class="status-radio">
+                                        <input type="radio" name="eating" value="mandiri">
+                                        <span class="radio-custom"></span>
+                                        Mandiri
+                                    </label>
+                                    <label class="status-radio">
+                                        <input type="radio" name="eating" value="dibantu">
+                                        <span class="radio-custom"></span>
+                                        Dibantu
+                                    </label>
+                                    <label class="status-radio">
+                                        <input type="radio" name="eating" value="tidak">
+                                        <span class="radio-custom"></span>
+                                        Tidak Dilakukan
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div class="activity-item">
+                                <div class="activity-icon">👕</div>
+                                <label class="activity-label">
+                                    <strong>Berpakaian</strong>
+                                    <small>Memakai dan melepas pakaian</small>
+                                </label>
+                                <div class="status-options">
+                                    <label class="status-radio">
+                                        <input type="radio" name="dressing" value="mandiri">
+                                        <span class="radio-custom"></span>
+                                        Mandiri
+                                    </label>
+                                    <label class="status-radio">
+                                        <input type="radio" name="dressing" value="dibantu">
+                                        <span class="radio-custom"></span>
+                                        Dibantu
+                                    </label>
+                                    <label class="status-radio">
+                                        <input type="radio" name="dressing" value="tidak">
+                                        <span class="radio-custom"></span>
+                                        Tidak Dilakukan
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div class="activity-item">
+                                <div class="activity-icon">🚿</div>
+                                <label class="activity-label">
+                                    <strong>Kebersihan Diri</strong>
+                                    <small>Mandi, sikat gigi, cuci muka</small>
+                                </label>
+                                <div class="status-options">
+                                    <label class="status-radio">
+                                        <input type="radio" name="hygiene" value="mandiri">
+                                        <span class="radio-custom"></span>
+                                        Mandiri
+                                    </label>
+                                    <label class="status-radio">
+                                        <input type="radio" name="hygiene" value="dibantu">
+                                        <span class="radio-custom"></span>
+                                        Dibantu
+                                    </label>
+                                    <label class="status-radio">
+                                        <input type="radio" name="hygiene" value="tidak">
+                                        <span class="radio-custom"></span>
+                                        Tidak Dilakukan
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary">💾 Simpan Data</button>
+                            <button type="button" id="clear-form" class="btn btn-outline">🗑️ Hapus Form</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section class="progress-section">
+            <div class="container">
+                <div class="progress-cards">
+                    <div class="stat-card">
+                        <div class="stat-icon">📈</div>
+                        <div class="stat-content">
+                            <h4>Tingkat Kemandirian</h4>
+                            <div class="stat-value" id="independence-rate">0%</div>
+                            <div class="stat-subtitle">7 hari terakhir</div>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">🔥</div>
+                        <div class="stat-content">
+                            <h4>Streak Aktivitas</h4>
+                            <div class="stat-value" id="activity-streak">0</div>
+                            <div class="stat-subtitle">hari berturut-turut</div>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">🎯</div>
+                        <div class="stat-content">
+                            <h4>Total Aktivitas</h4>
+                            <div class="stat-value" id="total-activities">0</div>
+                            <div class="stat-subtitle">dicatat minggu ini</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="chart-section">
+                    <div class="chart-card">
+                        <h3>Grafik Perkembangan Kemandirian</h3>
+                        <div class="chart-container">
+                            <canvas id="independenceChart"></canvas>
+                        </div>
+                    </div>
+
+                    <div class="weekly-summary">
+                        <h3>Ringkasan Minggu Ini</h3>
+                        <div id="weekly-summary-content" class="summary-content">
+                            <!-- Will be populated by JavaScript -->
+                        </div>
+                    </div>
+                </div>
+
+                <div class="export-section">
+                    <h3>Ekspor Laporan</h3>
+                    <div class="export-controls">
+                        <div class="date-range">
+                            <label for="start-date">Dari tanggal:</label>
+                            <input type="date" id="start-date" class="date-input">
+                            <label for="end-date">Sampai tanggal:</label>
+                            <input type="date" id="end-date" class="date-input">
+                        </div>
+                        <button id="export-pdf" class="btn btn-secondary">📄 Unduh Laporan PDF</button>
+                    </div>
+                </div>
+
+                <!-- Achievement Badges -->
+                <div class="achievements">
+                    <h3>Pencapaian</h3>
+                    <div id="badges-container" class="badges-container">
+                        <!-- Badges will be populated by JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="emergency-info">
+                <h3>Darurat Medis</h3>
+                <a href="tel:119" class="emergency-btn">📞 Telepon 119</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

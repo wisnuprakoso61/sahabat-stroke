@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tanda Darurat — SahabatStroke</title>
+    <meta name="description" content="Kenali tanda-tanda darurat stroke yang membutuhkan bantuan medis segera.">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#dc2626">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🫂</text></svg>">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Lewati ke konten utama</a>
+    
+    <header class="header emergency-header">
+        <div class="container">
+            <div class="brand">
+                <h1 class="brand-title">🫂 SahabatStroke</h1>
+                <a href="index.html" class="back-btn">← Kembali ke Beranda</a>
+            </div>
+            <div class="accessibility-controls">
+                <button id="toggle-large-text" class="toggle-btn" aria-pressed="false">
+                    <span class="toggle-icon">🔍</span>
+                    Mode Teks Besar
+                </button>
+                <button id="toggle-high-contrast" class="toggle-btn" aria-pressed="false">
+                    <span class="toggle-icon">🌓</span>
+                    Mode Kontras Tinggi
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content" class="main emergency-main">
+        <section class="emergency-banner">
+            <div class="container">
+                <div class="emergency-icon">🚨</div>
+                <h2 class="emergency-title">TANDA DARURAT</h2>
+                <p class="emergency-subtitle">Segera cari bantuan medis jika mengalami gejala berikut:</p>
+            </div>
+        </section>
+
+        <section class="emergency-symptoms">
+            <div class="container">
+                <div class="symptoms-grid">
+                    <div class="symptom-card critical">
+                        <div class="symptom-icon">😵</div>
+                        <h3 class="symptom-title">Wajah Tidak Simetris</h3>
+                        <ul class="symptom-list">
+                            <li>Salah satu sisi wajah turun atau miring</li>
+                            <li>Tidak bisa tersenyum dengan sempurna</li>
+                            <li>Mulut mencong ke satu sisi</li>
+                            <li>Mata sulit berkedip atau menutup</li>
+                        </ul>
+                    </div>
+
+                    <div class="symptom-card critical">
+                        <div class="symptom-icon">🗣️</div>
+                        <h3 class="symptom-title">Gangguan Bicara</h3>
+                        <ul class="symptom-list">
+                            <li>Bicara pelo atau cadel mendadak</li>
+                            <li>Sulit mengucapkan kata-kata</li>
+                            <li>Tidak bisa memahami pembicaraan</li>
+                            <li>Kehilangan kemampuan berbicara</li>
+                        </ul>
+                    </div>
+
+                    <div class="symptom-card critical">
+                        <div class="symptom-icon">🖐️</div>
+                        <h3 class="symptom-title">Kelemahan Separuh Badan</h3>
+                        <ul class="symptom-list">
+                            <li>Lengan atau kaki mendadak lemas</li>
+                            <li>Tidak bisa mengangkat tangan</li>
+                            <li>Sulit berjalan atau berdiri</li>
+                            <li>Kehilangan koordinasi gerakan</li>
+                        </ul>
+                    </div>
+
+                    <div class="symptom-card warning">
+                        <div class="symptom-icon">💔</div>
+                        <h3 class="symptom-title">Nyeri Dada & Sesak</h3>
+                        <ul class="symptom-list">
+                            <li>Nyeri dada yang hebat</li>
+                            <li>Sesak napas tiba-tiba</li>
+                            <li>Jantung berdebar kencang</li>
+                            <li>Keringat dingin berlebihan</li>
+                        </ul>
+                    </div>
+
+                    <div class="symptom-card warning">
+                        <div class="symptom-icon">🩸</div>
+                        <h3 class="symptom-title">Tekanan Darah Sangat Tinggi</h3>
+                        <ul class="symptom-list">
+                            <li>Sakit kepala hebat mendadak</li>
+                            <li>Penglihatan kabur atau ganda</li>
+                            <li>Mual dan muntah</li>
+                            <li>Pusing berputar</li>
+                        </ul>
+                    </div>
+
+                    <div class="symptom-card warning">
+                        <div class="symptom-icon">🤕</div>
+                        <h3 class="symptom-title">Gejala Lain yang Berbahaya</h3>
+                        <ul class="symptom-list">
+                            <li>Kehilangan kesadaran mendadak</li>
+                            <li>Kejang atau kekakuan otot</li>
+                            <li>Muntah darah atau kehitaman</li>
+                            <li>Demam tinggi dengan menggigil</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="emergency-action">
+            <div class="container">
+                <div class="action-card">
+                    <h3 class="action-title">Langkah Darurat</h3>
+                    <ol class="action-steps">
+                        <li><strong>Jangan Panik</strong> - Tetap tenang dan segera bertindak</li>
+                        <li><strong>Telepon 119</strong> - Atau bawa ke IGD rumah sakit terdekat</li>
+                        <li><strong>Catat Waktu</strong> - Kapan gejala pertama kali muncul</li>
+                        <li><strong>Jangan Berikan Obat</strong> - Kecuali sudah ada resep dokter</li>
+                        <li><strong>Posisi Aman</strong> - Baringkan dengan kepala sedikit tinggi</li>
+                    </ol>
+                    
+                    <div class="emergency-buttons">
+                        <a href="tel:119" class="emergency-call-btn">
+                            📞 TELEPON DARURAT 119
+                        </a>
+                        <button class="emergency-info-btn" onclick="showEmergencyInfo()">
+                            ℹ️ Info Rumah Sakit Terdekat
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="golden-time">
+            <div class="container">
+                <div class="golden-time-card">
+                    <h3>⏰ Golden Time - Waktu Emas</h3>
+                    <p class="golden-time-text">
+                        <strong>3-4.5 jam pertama</strong> sejak gejala muncul adalah waktu emas untuk penanganan stroke. 
+                        Semakin cepat mendapat pertolongan, semakin besar peluang pemulihan yang optimal.
+                    </p>
+                    <p class="golden-time-motto">
+                        <strong>"Time is Brain" - Waktu adalah Otak</strong>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Emergency Info Modal -->
+        <div id="emergency-info-modal" class="modal" style="display: none;">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3>Nomor Darurat Penting</h3>
+                    <button class="modal-close" onclick="closeEmergencyInfo()">&times;</button>
+                </div>
+                <div class="modal-body">
+                    <div class="emergency-contacts">
+                        <div class="contact-item">
+                            <strong>Ambulans & Darurat Medis:</strong>
+                            <a href="tel:119" class="contact-number">119</a>
+                        </div>
+                        <div class="contact-item">
+                            <strong>Polisi:</strong>
+                            <a href="tel:110" class="contact-number">110</a>
+                        </div>
+                        <div class="contact-item">
+                            <strong>Pemadam Kebakaran:</strong>
+                            <a href="tel:113" class="contact-number">113</a>
+                        </div>
+                        <div class="contact-item">
+                            <strong>SAR:</strong>
+                            <a href="tel:115" class="contact-number">115</a>
+                        </div>
+                    </div>
+                    <div class="hospital-reminder">
+                        <p><strong>Tips:</strong> Selalu catat alamat dan nomor telepon rumah sakit terdekat dari rumah Anda.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="emergency-info">
+                <h3>Darurat Medis</h3>
+                <a href="tel:119" class="emergency-btn">📞 Telepon 119</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
